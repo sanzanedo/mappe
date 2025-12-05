@@ -1,0 +1,8 @@
+{
+  "name": "Pisa Art Treasure Hunt",
+  "description": "Una caccia al tesoro interattiva a Pisa. Diventa una guida turistica, spiega i monumenti in inglese a un turista virtuale (AI) e sblocca le tappe successive.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
